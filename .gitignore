@@ -1,0 +1,24 @@
+# Visual Studio temporary files and build results
+.vs/
+**/Debug/
+**/Release/
+**/x64/
+**/Win32/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.ipch
+*.aps
+*.obj
+*.pch
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.tlog
+*.log
+*.idb
+*.cache
